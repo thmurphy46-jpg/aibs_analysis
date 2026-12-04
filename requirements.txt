@@ -1,0 +1,16 @@
+# Tested together on Python 3.11.15 (2026-12-03).
+# allensdk needs Python 3.11 (not 3.12/3.13) and pins old pandas/numpy,
+# so install everything into one 3.11 environment.
+allensdk==2.16.2
+pandas==1.5.3
+numpy==1.23.5
+scipy==1.10.1
+matplotlib==3.10.9
+networkx==3.6.1
+h5py==3.16.0
+pynrrd==1.1.4
+simpleitk==2.5.8
+# Reading Harris et al. 2019 .xls/.xlsx source files (only needed to rebuild
+# harris2019_hierarchy.csv or cre_line_classes.csv)
+xlrd==2.0.2
+openpyxl==3.1.5

@@ -1,0 +1,7 @@
+* text=auto
+*.sh text eol=lf
+*.py text
+*.md text
+*.csv text
+*.gz binary
+*.png binary

@@ -1,0 +1,12 @@
+# allensdk download cache (~740 MB for the isocortex set) - never commit
+cache/
+# scratch output of the individual analysis scripts
+results/
+# environments
+.venv/
+venv*/
+__pycache__/
+*.pyc
+# local Claude Code settings
+.claude/settings.local.json
+# data/ (gzipped analysis tables, ~21 MB) and figures/ ARE committed
